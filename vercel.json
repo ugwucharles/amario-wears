@@ -1,0 +1,8 @@
+{
+  "name": "amario-wears",
+  "alias": [
+    "amario.ng"
+  ],
+  "cleanUrls": true,
+  "framework": "vite"
+}
