@@ -1,6 +1,7 @@
 export default function PageHero({ eyebrow, title, subtitle, bgImage, align = 'center', height = '42vh' }) {
   return (
     <section
+      className="page-hero-section"
       style={{
         position: 'relative',
         height,
@@ -9,7 +10,6 @@ export default function PageHero({ eyebrow, title, subtitle, bgImage, align = 'c
         alignItems: 'center',
         justifyContent: align === 'center' ? 'center' : 'flex-start',
         overflow: 'hidden',
-        marginTop: 104, // account for announcement bar + navbar
       }}
     >
       {bgImage && (

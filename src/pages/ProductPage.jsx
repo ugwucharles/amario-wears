@@ -56,7 +56,7 @@ export default function ProductPage() {
   }
 
   return (
-    <div style={{ background: 'var(--color-black)', minHeight: '100vh', paddingTop: 104, color: '#fff' }}>
+    <div className="page-hero-section" style={{ background: 'var(--color-black)', minHeight: '100vh', color: '#fff' }}>
       <div style={{ maxWidth: 1400, margin: '0 auto', padding: '24px 24px 80px 24px' }}>
         <Breadcrumbs crumbs={[
           { label: 'Home', href: '/' },

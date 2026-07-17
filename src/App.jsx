@@ -27,8 +27,10 @@ function AppContent() {
 
   return (
     <>
-      <AnnouncementBar />
-      <Navbar />
+      <div style={{ position: 'fixed', top: 0, left: 0, right: 0, zIndex: 999 }}>
+        <AnnouncementBar />
+        <Navbar />
+      </div>
       <main style={{ minHeight: '80vh' }}>
         <Routes>
           <Route path="/" element={<HomePage />} />

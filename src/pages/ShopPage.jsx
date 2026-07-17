@@ -149,7 +149,7 @@ export default function ShopPage() {
                 </button>
               </div>
             ) : (
-              <div className="products-grid" style={{ gridTemplateColumns: 'repeat(3, 1fr)', gap: '32px var(--space-md)', width: '100%' }}>
+              <div className="products-grid" style={{ gap: '32px var(--space-md)', width: '100%' }}>
                 {filteredProducts.map((product, idx) => (
                   <ProductCard key={product.id} product={product} delay={idx * 50} />
                 ))}

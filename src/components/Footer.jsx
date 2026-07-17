@@ -63,7 +63,7 @@ export default function Footer() {
   return (
     <footer className="footer" aria-label="Site footer">
       <div className="footer__inner">
-        <div className="footer__top" style={{ display: 'grid', gridTemplateColumns: '2fr 1fr 1fr 1fr', gap: '48px' }}>
+        <div className="footer__top">
           {/* Brand */}
           <div>
             <div className="footer__brand-logo">ARM<span>A</span>RIO</div>
